@@ -1,0 +1,64 @@
+PRIVACY POLICY
+
+Last updated: 30 December 2026
+
+Undrift is made by mezyan. This policy says what the app looks at, what it keeps, and what it never does. In short: everything stays on your phone.
+
+No internet
+
+Undrift does not have Android’s internet permission. It cannot send your data to us or to anyone else. There are no accounts, no ads, no analytics and no trackers.
+
+The Accessibility permission
+
+Undrift needs Android’s Accessibility permission to work. It asks for your agreement first, and only uses it to:
+
+• notice when an app you picked is opened, closed or covered
+• read the structure of the screen in some of those apps, such as whether short videos or your messages are open
+• read the title, channel name and length of the video on screen in YouTube
+• show Undrift’s own screen on top of the app, and go back or to the home screen when you tap a button that says so
+
+Undrift ignores password fields and anything you type. It does not read apps you have not picked, and it never offers banking, password or health apps it recognises.
+
+Usage access
+
+This permission is optional. With it, Android tells Undrift how long and how often each app on your phone was open. Undrift uses this to show the Usage pages. It covers every app with an icon in your app list, not only the ones you picked, but never what you did in them. You can take the permission back in Android’s settings at any time.
+
+What is kept on your phone
+
+• The apps you picked, your groups, and all your limits
+• How long you used them each day, how much of that was drifting, and how many breaks you took
+• For each limit, how much of it you used each day, how often you went on after it, and the unused time you saved
+• If Usage access is on: how long and how often each app was open each day, at which hours, and how often you unlocked your phone
+• What you said you came for, and study topics you typed, so you can pick them again
+• YouTube channels you told Undrift are, or are not, for studying
+• Your quiet times, focus session and app settings
+
+Video titles and other screen content are only checked in memory while you use the app. They are not saved.
+
+How long it is kept
+
+Daily history is deleted after 90 days. Everything else stays until you change it. “Delete all my data” in Settings removes everything at once, and so does uninstalling Undrift. Your data is left out of Android backups.
+
+Notifications
+
+If you allow them, notifications are only used to tell you that a focus session has ended or that Undrift has stopped working.
+
+Sharing
+
+We do not receive, sell or share your data, because it never reaches us.
+
+Children
+
+Undrift is not aimed at children under 13. As it collects nothing, we hold no data about anyone of any age.
+
+Your rights
+
+Laws such as the GDPR give you rights over your personal data. Since your data is only on your phone, you can see, change and delete it yourself in the app at any time.
+
+Changes
+
+If this policy changes, the new version comes with an app update and the date above changes. If Undrift ever needed to use data in a new way, it would ask you first.
+
+Contact
+
+mezyan, mezyantbe@gmail.com
