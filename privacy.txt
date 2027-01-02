@@ -1,6 +1,6 @@
 PRIVACY POLICY
 
-Last updated: 30 December 2026
+Last updated: 2 January 2027
 
 Undrift is made by mezyan. This policy says what the app looks at, what it keeps, and what it never does. In short: everything stays on your phone.
 
@@ -12,20 +12,20 @@ The Accessibility permission
 
 Undrift needs Android’s Accessibility permission to work. It asks for your agreement first, and only uses it to:
 
-• notice when an app you picked is opened, closed or covered
+• notice which app is opened, closed or covered
 • read the structure of the screen in some of those apps, such as whether short videos or your messages are open
 • read the title, channel name and length of the video on screen in YouTube
 • show Undrift’s own screen on top of the app, and go back or to the home screen when you tap a button that says so
 
-Undrift ignores password fields and anything you type. It does not read apps you have not picked, and it never offers banking, password or health apps it recognises.
+Undrift ignores password fields and anything you type. It only reads apps you turned it on for: by switching on drifting, or with a limit, a focus session or a quiet time. It never offers banking, password or health apps it recognises.
 
 Usage access
 
-This permission is optional. With it, Android tells Undrift how long and how often each app on your phone was open. Undrift uses this to show the Usage pages. It covers every app with an icon in your app list, not only the ones you picked, but never what you did in them. You can take the permission back in Android’s settings at any time.
+This permission is optional. With it, Android tells Undrift how long and how often each app on your phone was open. Undrift uses this to show the Usage pages. It covers every app with an icon in your app list, not only the ones Undrift is on for, but never what you did in them. You can take the permission back in Android’s settings at any time.
 
 What is kept on your phone
 
-• The apps you picked, your groups, and all your limits
+• The apps Undrift is on for, your groups, and all your limits
 • How long you used them each day, how much of that was drifting, and how many breaks you took
 • For each limit, how much of it you used each day, how often you went on after it, and the unused time you saved
 • If Usage access is on: how long and how often each app was open each day, at which hours, and how often you unlocked your phone
